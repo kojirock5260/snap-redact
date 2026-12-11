@@ -1,0 +1,37 @@
+Selecione uma área, oculte, contorne, aponte e mande direto para a área de transferência. Nada sai do seu computador.
+
+O Snap Redact é para aquele momento em que você quer colar parte de uma página no Slack, em um relatório de bug ou em um documento, com algo coberto de preto e algo apontado. Uma só viagem: selecionar, marcar, copiar. Sem aba de editor, sem conta, sem upload.
+
+A interface segue o idioma do seu navegador (8 idiomas, incluindo português). As capturas de tela desta página foram feitas em um navegador em japonês.
+
+COMO FUNCIONA
+1. Clique no ícone da barra de ferramentas, use o menu do botão direito ou pressione Cmd+Shift+E (Ctrl+Shift+E no Windows e no Linux).
+2. Arraste para escolher uma área ou clique em um elemento para selecioná-lo com exatidão. Cmd+A / Ctrl+A seleciona toda a página visível.
+3. Ocultar (1), Caixa (2) ou Seta (3). Arraste dentro da seleção para desenhar, ou clique em um elemento para ocultá-lo ou contorná-lo com precisão.
+4. Copie (Cmd+C ou Enter) ou salve como PNG (Cmd+S). Pronto.
+
+UMA OCULTAÇÃO QUE NÃO PODE SER DESFEITA
+Ocultar pinta um bloco sólido e opaco. Não há desfoque nem mosaico, de propósito: os dois podem ser revertidos, e uma captura de tela que você já compartilhou não pode ser recolhida. O que foi ocultado some da imagem.
+
+NADA SAI DO SEU COMPUTADOR
+- Sem servidor, sem nuvem, sem análise de uso, sem relatórios de falha, sem fontes externas
+- Sem permissão de armazenamento: a extensão não guarda nada, nem mesmo configurações
+- A captura é processada dentro da página e entregue direto à sua área de transferência ou à sua pasta de downloads
+
+SEM AVISOS NA INSTALAÇÃO
+Apenas três permissões: activeTab, scripting e contextMenus. Nenhuma delas exibe aviso. clipboardWrite e downloads não são solicitadas, de propósito.
+
+FEITO PARA
+- Desenvolvedores e QA que abrem relatórios de bug
+- Equipes de suporte que compartilham a tela de um cliente com os dados da conta ocultos
+- Qualquer pessoa que cole capturas de tela em chats e documentos
+
+DETALHES
+- Seleção de elemento: ao passar o mouse aparece um contorno tracejado, e o clique pega o retângulo daquele elemento. A página em si nunca é modificada
+- Mova a seleção com as setas do teclado (Shift para 10 px) e redimensione com oito alças
+- Qualidade Retina: a imagem é exportada no tamanho em pixels do dispositivo
+- Use o atalho de teclado para capturar menus e dicas que só aparecem ao passar o mouse, sem mexer o mouse
+- 8 idiomas, conforme o idioma do navegador: português (Brasil), inglês, japonês, espanhol, russo, francês, alemão e coreano
+- Somente captura de área. A captura da página inteira não está incluída, de propósito
+
+Código aberto: https://github.com/kojirock5260/snap-redact

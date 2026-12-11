@@ -1,0 +1,79 @@
+{
+  "appDesc": {
+    "message": "Скриншот части страницы: скройте личное, добавьте рамку или стрелку и скопируйте. Ничего не покидает ваш компьютер.",
+    "description": "Shown in the Chrome Web Store and on chrome://extensions."
+  },
+  "menuStart": {
+    "message": "Снимок выбранной области",
+    "description": "The right-click menu entry that starts a capture."
+  },
+  "cmdStart": {
+    "message": "Снимок выбранной области: то, что видно при наведении, остаётся на экране",
+    "description": "Shown on chrome://extensions/shortcuts, next to the key assignment."
+  },
+
+  "toolFill": { "message": "Скрыть", "description": "Tool that paints an opaque block." },
+  "toolBox": { "message": "Рамка", "description": "Tool that draws a rectangle outline." },
+  "toolArrow": { "message": "Стрелка", "description": "Tool that draws an arrow." },
+
+  "actUndo": { "message": "Отменить" },
+  "actSave": { "message": "Сохранить" },
+  "actCopy": { "message": "Копировать" },
+  "actHelp": { "message": "Справка" },
+
+  "hintDrag": {
+    "message": "Выделите область или щёлкните элемент",
+    "description": "Shown before a region is chosen, where the screen is just dimmed."
+  },
+  "hintAll": {
+    "message": "Выделить весь снимок",
+    "description": "Next to Cmd+A in the same hint. Selects the whole captured viewport."
+  },
+
+  "helpTitle": { "message": "Редактирование", "description": "Heading of the help panel." },
+  "helpEdge": {
+    "message": "потянуть за край",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpEdgeDesc": { "message": "Увеличить или уменьшить выделение" },
+  "helpClick": {
+    "message": "щелчок по элементу",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpClickDesc": { "message": "Скрыть или обвести именно этот элемент" },
+  "helpNudgeDesc": {
+    "message": "Сдвинуть выделение на $STEP$ px, с Shift — на $FAST$ px",
+    "description": "Next to the arrow keys in the help panel.",
+    "placeholders": {
+      "step": { "content": "$1", "example": "1" },
+      "fast": { "content": "$2", "example": "10" }
+    }
+  },
+  "helpUndoDesc": { "message": "Отменить последнее действие" },
+  "helpCopyDesc": { "message": "Скопировать и закрыть" },
+  "helpSaveDesc": { "message": "Сохранить как PNG и закрыть" },
+  "helpCancelDesc": { "message": "Отмена" },
+  "helpSelfDesc": { "message": "Эта справка" },
+
+  "toastCopied": { "message": "Скопировано" },
+  "toastSaved": { "message": "Сохранено" },
+  "toastNoImage": { "message": "Не удалось создать изображение" },
+  "toastInsecure": {
+    "message": "На этой странице копирование недоступно. Нажмите $KEY$, чтобы сохранить",
+    "description": "Shown on http: pages, where the browser refuses clipboard writes.",
+    "placeholders": { "key": { "content": "$1", "example": "Ctrl+S" } }
+  },
+  "toastDenied": {
+    "message": "Не удалось скопировать. Нажмите $KEY$, чтобы сохранить",
+    "placeholders": { "key": { "content": "$1", "example": "Ctrl+S" } }
+  },
+
+  "errUnsupported": {
+    "message": "Снимок этой страницы сделать нельзя",
+    "description": "Tooltip on the toolbar icon after a failure."
+  },
+  "errFileAccess": {
+    "message": "Разрешите доступ к файлам по ссылкам file:// на странице сведений о расширении"
+  },
+  "errImage": { "message": "Не удалось открыть изображение" }
+}

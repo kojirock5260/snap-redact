@@ -1,6 +1,6 @@
 {
   "appDesc": {
-    "message": "Select an area, hide it, box it, point at it, then straight to the clipboard.",
+    "message": "Screenshot part of a page, redact what's private, annotate with a box or arrow, and copy it. Nothing leaves your machine.",
     "description": "Shown in the Chrome Web Store and on chrome://extensions."
   },
   "menuStart": {

@@ -2,6 +2,19 @@
 
 [日本語](CHANGELOG.ja.md)
 
+## Unreleased
+
+### Added
+
+- Six more languages: Spanish, Portuguese (Brazil), Russian, French, German and
+  Korean. The UI still follows the browser's display language, and any other
+  language falls back to English
+
+### Changed
+
+- The store summary now uses the words people search for: screenshot, redact,
+  annotate. The old one listed the steps without ever naming a screenshot
+
 ## 1.0.1 — 2026-12-11
 
 ### Changed

@@ -1,0 +1,79 @@
+{
+  "appDesc": {
+    "message": "Captura de tela de parte da página: oculte o que é privado, marque com caixa ou seta e copie. Nada sai do seu computador.",
+    "description": "Shown in the Chrome Web Store and on chrome://extensions."
+  },
+  "menuStart": {
+    "message": "Capturar uma área selecionada",
+    "description": "The right-click menu entry that starts a capture."
+  },
+  "cmdStart": {
+    "message": "Capturar uma área selecionada, mantendo na tela o que aparece ao passar o mouse",
+    "description": "Shown on chrome://extensions/shortcuts, next to the key assignment."
+  },
+
+  "toolFill": { "message": "Ocultar", "description": "Tool that paints an opaque block." },
+  "toolBox": { "message": "Caixa", "description": "Tool that draws a rectangle outline." },
+  "toolArrow": { "message": "Seta", "description": "Tool that draws an arrow." },
+
+  "actUndo": { "message": "Desfazer" },
+  "actSave": { "message": "Salvar" },
+  "actCopy": { "message": "Copiar" },
+  "actHelp": { "message": "Ajuda" },
+
+  "hintDrag": {
+    "message": "Arraste para escolher uma área ou clique em um elemento",
+    "description": "Shown before a region is chosen, where the screen is just dimmed."
+  },
+  "hintAll": {
+    "message": "Selecionar a captura inteira",
+    "description": "Next to Cmd+A in the same hint. Selects the whole captured viewport."
+  },
+
+  "helpTitle": { "message": "Edição", "description": "Heading of the help panel." },
+  "helpEdge": {
+    "message": "arrastar uma borda",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpEdgeDesc": { "message": "Aumentar ou diminuir a seleção" },
+  "helpClick": {
+    "message": "clicar em um elemento",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpClickDesc": { "message": "Ocultar ou contornar exatamente esse elemento" },
+  "helpNudgeDesc": {
+    "message": "Mover a seleção $STEP$ px, ou $FAST$ px com Shift",
+    "description": "Next to the arrow keys in the help panel.",
+    "placeholders": {
+      "step": { "content": "$1", "example": "1" },
+      "fast": { "content": "$2", "example": "10" }
+    }
+  },
+  "helpUndoDesc": { "message": "Desfazer a última marcação" },
+  "helpCopyDesc": { "message": "Copiar e fechar" },
+  "helpSaveDesc": { "message": "Salvar como PNG e fechar" },
+  "helpCancelDesc": { "message": "Cancelar" },
+  "helpSelfDesc": { "message": "Esta ajuda" },
+
+  "toastCopied": { "message": "Copiado" },
+  "toastSaved": { "message": "Salvo" },
+  "toastNoImage": { "message": "Não foi possível criar a imagem" },
+  "toastInsecure": {
+    "message": "Não é possível copiar nesta página. Pressione $KEY$ para salvar",
+    "description": "Shown on http: pages, where the browser refuses clipboard writes.",
+    "placeholders": { "key": { "content": "$1", "example": "Ctrl+S" } }
+  },
+  "toastDenied": {
+    "message": "Não foi possível copiar. Pressione $KEY$ para salvar",
+    "placeholders": { "key": { "content": "$1", "example": "Ctrl+S" } }
+  },
+
+  "errUnsupported": {
+    "message": "Não é possível capturar esta página",
+    "description": "Tooltip on the toolbar icon after a failure."
+  },
+  "errFileAccess": {
+    "message": "Ative o acesso a URLs de arquivo na página de detalhes da extensão"
+  },
+  "errImage": { "message": "Não foi possível abrir a imagem" }
+}

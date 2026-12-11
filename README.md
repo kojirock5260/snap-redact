@@ -15,7 +15,7 @@ A Chrome extension.
 - **Zero external communication**: no analytics, no cloud upload, no external fonts. Your screenshots never leave your machine
 - **One trip**: no mode picker, no separate editor tab. Select, mark, copy
 - **Only what is needed**: area selection only. Full-page capture is already well served elsewhere
-- **English and Japanese**: the UI follows your browser's display language. No setting to choose, and no preference to store
+- **Eight languages**: English, Japanese, Spanish, Portuguese (Brazil), Russian, French, German and Korean. The UI follows your browser's display language. No setting to choose, and no preference to store
 
 ## Privacy
 

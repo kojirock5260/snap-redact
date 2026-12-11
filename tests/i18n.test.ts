@@ -33,16 +33,34 @@ const locales = new Map<string, Messages>(
   }),
 );
 
+/** 基準にする言語。manifest の `default_locale` と同じ。 */
 const en = locales.get("en") ?? {};
-const ja = locales.get("ja") ?? {};
+
+/** 対応している言語。README とストアの説明文に並べている 8 つと同じ。 */
+const LANGUAGES = ["de", "en", "es", "fr", "ja", "ko", "pt_BR", "ru"];
+
+/** ストアの概要欄に入る文字数の上限。超えるとアップロードで弾かれる。 */
+const SUMMARY_LIMIT = 132;
+
+/**
+ * 文面に書かれた `$NAME$` 形式の差し込みを取り出す。
+ *
+ * @param text 対訳の文面
+ * @returns 差し込みの名前を小文字にして並べたもの
+ */
+function tokens(text: string): string[] {
+  return [...text.matchAll(/\$([A-Za-z0-9_]+)\$/g)].map((m) => m[1].toLowerCase()).sort();
+}
 
 describe("locales", () => {
-  it("ships the two languages the manifest promises", () => {
-    expect([...locales.keys()].sort()).toEqual(["en", "ja"]);
+  it("ships the languages the store listing promises", () => {
+    expect([...locales.keys()].sort()).toEqual(LANGUAGES);
   });
 
   it("has the same keys in every language", () => {
-    expect(Object.keys(ja).sort()).toEqual(Object.keys(en).sort());
+    for (const [name, messages] of locales) {
+      expect(Object.keys(messages).sort(), name).toEqual(Object.keys(en).sort());
+    }
   });
 
   it("leaves no message empty", () => {
@@ -53,11 +71,30 @@ describe("locales", () => {
     }
   });
 
-  it("declares the same placeholders on both sides", () => {
-    for (const key of Object.keys(en)) {
-      expect(Object.keys(ja[key]?.placeholders ?? {}), key).toEqual(
-        Object.keys(en[key].placeholders ?? {}),
-      );
+  it("declares the same placeholders in every language", () => {
+    for (const [name, messages] of locales) {
+      for (const key of Object.keys(en)) {
+        expect(Object.keys(messages[key]?.placeholders ?? {}), `${name}/${key}`).toEqual(
+          Object.keys(en[key].placeholders ?? {}),
+        );
+      }
+    }
+  });
+
+  // 宣言だけ残して文面から `$KEY$` を落とすと、押すキーが画面に出なくなる。
+  it("uses the same placeholders in the text of every language", () => {
+    for (const [name, messages] of locales) {
+      for (const key of Object.keys(en)) {
+        expect(tokens(messages[key]?.message ?? ""), `${name}/${key}`).toEqual(
+          tokens(en[key].message),
+        );
+      }
+    }
+  });
+
+  it("keeps the store summary within the limit", () => {
+    for (const [name, messages] of locales) {
+      expect(messages.appDesc?.message.length, name).toBeLessThanOrEqual(SUMMARY_LIMIT);
     }
   });
 });
@@ -79,9 +116,10 @@ describe("keys used in src", () => {
   });
 
   it("has every used key translated", () => {
-    for (const key of [...used].sort()) {
-      expect(en, `en is missing ${key}`).toHaveProperty(key);
-      expect(ja, `ja is missing ${key}`).toHaveProperty(key);
+    for (const [name, messages] of locales) {
+      for (const key of [...used].sort()) {
+        expect(messages, `${name} is missing ${key}`).toHaveProperty(key);
+      }
     }
   });
 });

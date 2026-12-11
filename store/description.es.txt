@@ -1,0 +1,37 @@
+Selecciona un área, oculta, recuadra, señala y directo al portapapeles. Nada sale de tu equipo.
+
+Snap Redact es para ese momento en que quieres pegar parte de una página en Slack, en un informe de error o en un documento, con algo tapado en negro y algo señalado. Un solo viaje: seleccionar, marcar, copiar. Sin pestaña de editor, sin cuenta, sin subir nada.
+
+La interfaz sigue el idioma de tu navegador (8 idiomas, español incluido). Las capturas de pantalla de esta ficha se hicieron en un navegador en japonés.
+
+CÓMO FUNCIONA
+1. Haz clic en el icono de la barra de herramientas, usa el menú contextual o pulsa Cmd+Mayús+E (Ctrl+Mayús+E en Windows y Linux).
+2. Arrastra para elegir un área o haz clic en un elemento para seleccionarlo con exactitud. Cmd+A / Ctrl+A selecciona toda la página visible.
+3. Ocultar (1), Recuadro (2) o Flecha (3). Arrastra dentro de la selección para dibujar, o haz clic en un elemento para ocultarlo o recuadrarlo con precisión.
+4. Copia (Cmd+C o Intro) o guarda como PNG (Cmd+S). Listo.
+
+UNA OCULTACIÓN QUE NO SE PUEDE REVERTIR
+Ocultar pinta un bloque sólido y opaco. No hay desenfoque ni mosaico, a propósito: ambos se pueden revertir, y una captura de pantalla que ya compartiste no se puede retirar. Lo que se oculta desaparece de la imagen.
+
+NADA SALE DE TU EQUIPO
+- Sin servidor, sin nube, sin analíticas, sin informes de fallos, sin fuentes externas
+- Sin permiso de almacenamiento: la extensión no guarda nada, ni siquiera ajustes
+- La captura se procesa dentro de la página y pasa directamente a tu portapapeles o a tu carpeta de descargas
+
+SIN ADVERTENCIAS AL INSTALAR
+Solo tres permisos: activeTab, scripting y contextMenus. Ninguno muestra una advertencia. clipboardWrite y downloads no se solicitan, de forma deliberada.
+
+PENSADA PARA
+- Desarrolladores y QA que redactan informes de errores
+- Equipos de soporte que comparten la pantalla de un cliente con los datos de la cuenta ocultos
+- Cualquiera que pegue capturas de pantalla en chats y documentos
+
+DETALLES
+- Selección de elementos: al pasar el cursor aparece un contorno discontinuo y al hacer clic se toma el rectángulo de ese elemento. La página en sí nunca se modifica
+- Mueve la selección con las flechas del teclado (Mayús para 10 px) y cambia su tamaño con ocho tiradores
+- Calidad Retina: la imagen se exporta al tamaño en píxeles del dispositivo
+- Usa el atajo de teclado para capturar menús y descripciones emergentes que solo aparecen al pasar el cursor, sin mover el ratón
+- 8 idiomas, según el idioma del navegador: español, inglés, japonés, portugués (Brasil), ruso, francés, alemán y coreano
+- Solo captura de área. La captura de página completa no se incluye, de forma deliberada
+
+Código abierto: https://github.com/kojirock5260/snap-redact

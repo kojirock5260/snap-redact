@@ -2,7 +2,7 @@ Select an area, hide it, box it, point at it, then straight to the clipboard. No
 
 Snap Redact is for the moment you want to paste part of a page into Slack, a bug report, or a doc, with something blacked out and something pointed at. One trip: select, mark, copy. No editor tab, no account, no upload.
 
-The UI follows your browser language, English or Japanese. The screenshots were taken in a Japanese browser.
+The UI follows your browser language (8 languages). The screenshots were taken in a Japanese browser.
 
 HOW IT WORKS
 1. Click the toolbar icon, use the right-click menu, or press Cmd+Shift+E (Ctrl+Shift+E on Windows and Linux).
@@ -31,7 +31,7 @@ DETAILS
 - Move the selection with the arrow keys (Shift for 10px), resize it with eight handles
 - Retina-quality output: the image is exported at device pixel size
 - Use the keyboard shortcut to capture hover menus and tooltips without moving the mouse
-- English and Japanese, following your browser language
+- 8 languages, following your browser language: English, Japanese, Spanish, Portuguese (Brazil), Russian, French, German and Korean
 - Area capture only. Full-page capture is deliberately not included
 
 Open source: https://github.com/kojirock5260/snap-redact

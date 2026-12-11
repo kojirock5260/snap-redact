@@ -1,0 +1,37 @@
+Sélectionnez une zone, masquez, encadrez, pointez, puis direct dans le presse-papiers. Rien ne quitte votre machine.
+
+Snap Redact est fait pour le moment où vous voulez coller une partie de page dans Slack, un rapport de bug ou un document, avec un élément noirci et un autre pointé. Un seul aller : sélectionner, marquer, copier. Pas d'onglet d'édition, pas de compte, pas d'envoi.
+
+L'interface suit la langue de votre navigateur (8 langues, dont le français). Les captures d'écran de cette fiche ont été réalisées dans un navigateur en japonais.
+
+COMMENT ÇA MARCHE
+1. Cliquez sur l'icône de la barre d'outils, utilisez le menu contextuel ou appuyez sur Cmd+Maj+E (Ctrl+Maj+E sous Windows et Linux).
+2. Faites glisser pour choisir une zone, ou cliquez sur un élément pour le sélectionner exactement. Cmd+A / Ctrl+A sélectionne toute la page visible.
+3. Masquer (1), Cadre (2) ou Flèche (3). Faites glisser dans la sélection pour dessiner, ou cliquez sur un élément pour le masquer ou l'encadrer précisément.
+4. Copiez (Cmd+C ou Entrée) ou enregistrez en PNG (Cmd+S). C'est fait.
+
+UN MASQUAGE IRRÉVERSIBLE
+Masquer peint un bloc uni et opaque. Ni flou ni mosaïque, volontairement : les deux peuvent être inversés, et une capture d'écran déjà partagée ne se rattrape pas. Ce qui est masqué a disparu de l'image.
+
+RIEN NE QUITTE VOTRE MACHINE
+- Pas de serveur, pas de cloud, pas de statistiques, pas de rapports de plantage, pas de polices externes
+- Pas d'autorisation de stockage : l'extension ne conserve rien, pas même des réglages
+- La capture est traitée dans la page et remise directement à votre presse-papiers ou à votre dossier de téléchargements
+
+AUCUN AVERTISSEMENT À L'INSTALLATION
+Trois autorisations seulement : activeTab, scripting et contextMenus. Aucune n'affiche d'avertissement. clipboardWrite et downloads ne sont volontairement pas demandées.
+
+POUR QUI
+- Les développeurs et la QA qui rédigent des rapports de bug
+- Les équipes de support qui partagent l'écran d'un client en masquant les informations du compte
+- Toute personne qui colle des captures d'écran dans des discussions et des documents
+
+DÉTAILS
+- Sélection d'élément : le survol affiche un contour en pointillés, le clic prend le rectangle de cet élément. La page elle-même n'est jamais modifiée
+- Déplacez la sélection avec les touches fléchées (Maj pour 10 px), redimensionnez-la avec huit poignées
+- Qualité Retina : l'image est exportée à la taille en pixels de l'appareil
+- Utilisez le raccourci clavier pour capturer les menus et infobulles visibles au survol, sans bouger la souris
+- 8 langues, selon la langue du navigateur : français, anglais, japonais, espagnol, portugais (Brésil), russe, allemand et coréen
+- Capture de zone uniquement. La capture de page entière est volontairement absente
+
+Code source ouvert : https://github.com/kojirock5260/snap-redact

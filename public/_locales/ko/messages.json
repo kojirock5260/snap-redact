@@ -1,0 +1,79 @@
+{
+  "appDesc": {
+    "message": "페이지 일부를 스크린샷으로 찍고, 민감한 부분을 가리고, 상자나 화살표로 표시해 바로 복사하세요. 아무것도 기기 밖으로 나가지 않습니다.",
+    "description": "Shown in the Chrome Web Store and on chrome://extensions."
+  },
+  "menuStart": {
+    "message": "선택한 영역 캡처",
+    "description": "The right-click menu entry that starts a capture."
+  },
+  "cmdStart": {
+    "message": "선택한 영역 캡처(마우스를 올렸을 때의 표시 유지)",
+    "description": "Shown on chrome://extensions/shortcuts, next to the key assignment."
+  },
+
+  "toolFill": { "message": "가리기", "description": "Tool that paints an opaque block." },
+  "toolBox": { "message": "상자", "description": "Tool that draws a rectangle outline." },
+  "toolArrow": { "message": "화살표", "description": "Tool that draws an arrow." },
+
+  "actUndo": { "message": "실행 취소" },
+  "actSave": { "message": "저장" },
+  "actCopy": { "message": "복사" },
+  "actHelp": { "message": "도움말" },
+
+  "hintDrag": {
+    "message": "드래그해 영역을 선택하거나 요소를 클릭하세요",
+    "description": "Shown before a region is chosen, where the screen is just dimmed."
+  },
+  "hintAll": {
+    "message": "캡처 전체 선택",
+    "description": "Next to Cmd+A in the same hint. Selects the whole captured viewport."
+  },
+
+  "helpTitle": { "message": "편집", "description": "Heading of the help panel." },
+  "helpEdge": {
+    "message": "가장자리 드래그",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpEdgeDesc": { "message": "선택 영역 늘리기 / 줄이기" },
+  "helpClick": {
+    "message": "요소 클릭",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpClickDesc": { "message": "해당 요소만 정확히 가리기 / 상자 표시" },
+  "helpNudgeDesc": {
+    "message": "선택 영역을 $STEP$px 이동, Shift를 누르면 $FAST$px",
+    "description": "Next to the arrow keys in the help panel.",
+    "placeholders": {
+      "step": { "content": "$1", "example": "1" },
+      "fast": { "content": "$2", "example": "10" }
+    }
+  },
+  "helpUndoDesc": { "message": "마지막 표시 실행 취소" },
+  "helpCopyDesc": { "message": "복사하고 닫기" },
+  "helpSaveDesc": { "message": "PNG로 저장하고 닫기" },
+  "helpCancelDesc": { "message": "취소" },
+  "helpSelfDesc": { "message": "이 도움말" },
+
+  "toastCopied": { "message": "복사했습니다" },
+  "toastSaved": { "message": "저장했습니다" },
+  "toastNoImage": { "message": "이미지를 만들 수 없습니다" },
+  "toastInsecure": {
+    "message": "이 페이지에서는 복사할 수 없습니다. 저장하려면 $KEY$ 키를 누르세요",
+    "description": "Shown on http: pages, where the browser refuses clipboard writes.",
+    "placeholders": { "key": { "content": "$1", "example": "Ctrl+S" } }
+  },
+  "toastDenied": {
+    "message": "복사하지 못했습니다. 저장하려면 $KEY$ 키를 누르세요",
+    "placeholders": { "key": { "content": "$1", "example": "Ctrl+S" } }
+  },
+
+  "errUnsupported": {
+    "message": "이 페이지는 캡처할 수 없습니다",
+    "description": "Tooltip on the toolbar icon after a failure."
+  },
+  "errFileAccess": {
+    "message": "확장 프로그램 세부정보 페이지에서 파일 URL 액세스를 허용하세요"
+  },
+  "errImage": { "message": "이미지를 열 수 없습니다" }
+}

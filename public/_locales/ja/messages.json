@@ -1,6 +1,6 @@
 {
   "appDesc": {
-    "message": "範囲を選んで、隠して、囲って、指して、そのままクリップボードへ。",
+    "message": "ページの一部をスクリーンショット。見せたくない所を黒塗りして、枠と矢印を付けて、そのままクリップボードへ。",
     "description": "Shown in the Chrome Web Store and on chrome://extensions."
   },
   "menuStart": {

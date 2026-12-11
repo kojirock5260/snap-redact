@@ -1,0 +1,79 @@
+{
+  "appDesc": {
+    "message": "Screenshot eines Seitenausschnitts: Privates verdecken, mit Rahmen oder Pfeil markieren und kopieren. Nichts verlässt den Rechner.",
+    "description": "Shown in the Chrome Web Store and on chrome://extensions."
+  },
+  "menuStart": {
+    "message": "Ausgewählten Bereich aufnehmen",
+    "description": "The right-click menu entry that starts a capture."
+  },
+  "cmdStart": {
+    "message": "Ausgewählten Bereich aufnehmen, Hover-Zustände bleiben sichtbar",
+    "description": "Shown on chrome://extensions/shortcuts, next to the key assignment."
+  },
+
+  "toolFill": { "message": "Verdecken", "description": "Tool that paints an opaque block." },
+  "toolBox": { "message": "Rahmen", "description": "Tool that draws a rectangle outline." },
+  "toolArrow": { "message": "Pfeil", "description": "Tool that draws an arrow." },
+
+  "actUndo": { "message": "Rückgängig" },
+  "actSave": { "message": "Speichern" },
+  "actCopy": { "message": "Kopieren" },
+  "actHelp": { "message": "Hilfe" },
+
+  "hintDrag": {
+    "message": "Bereich aufziehen oder ein Element anklicken",
+    "description": "Shown before a region is chosen, where the screen is just dimmed."
+  },
+  "hintAll": {
+    "message": "Gesamte Aufnahme auswählen",
+    "description": "Next to Cmd+A in the same hint. Selects the whole captured viewport."
+  },
+
+  "helpTitle": { "message": "Bearbeiten", "description": "Heading of the help panel." },
+  "helpEdge": {
+    "message": "Kante ziehen",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpEdgeDesc": { "message": "Auswahl vergrößern oder verkleinern" },
+  "helpClick": {
+    "message": "Element anklicken",
+    "description": "Left column of the help panel. A gesture, not a key."
+  },
+  "helpClickDesc": { "message": "Genau dieses Element verdecken oder einrahmen" },
+  "helpNudgeDesc": {
+    "message": "Auswahl um $STEP$ px verschieben, mit Umschalt um $FAST$ px",
+    "description": "Next to the arrow keys in the help panel.",
+    "placeholders": {
+      "step": { "content": "$1", "example": "1" },
+      "fast": { "content": "$2", "example": "10" }
+    }
+  },
+  "helpUndoDesc": { "message": "Letzte Markierung rückgängig machen" },
+  "helpCopyDesc": { "message": "Kopieren und schließen" },
+  "helpSaveDesc": { "message": "Als PNG speichern und schließen" },
+  "helpCancelDesc": { "message": "Abbrechen" },
+  "helpSelfDesc": { "message": "Diese Hilfe" },
+
+  "toastCopied": { "message": "Kopiert" },
+  "toastSaved": { "message": "Gespeichert" },
+  "toastNoImage": { "message": "Das Bild konnte nicht erstellt werden" },
+  "toastInsecure": {
+    "message": "Kopieren ist auf dieser Seite blockiert. Zum Speichern $KEY$ drücken",
+    "description": "Shown on http: pages, where the browser refuses clipboard writes.",
+    "placeholders": { "key": { "content": "$1", "example": "Strg+S" } }
+  },
+  "toastDenied": {
+    "message": "Kopieren fehlgeschlagen. Zum Speichern $KEY$ drücken",
+    "placeholders": { "key": { "content": "$1", "example": "Strg+S" } }
+  },
+
+  "errUnsupported": {
+    "message": "Diese Seite kann nicht aufgenommen werden",
+    "description": "Tooltip on the toolbar icon after a failure."
+  },
+  "errFileAccess": {
+    "message": "Auf der Detailseite der Erweiterung den Zugriff auf Datei-URLs aktivieren"
+  },
+  "errImage": { "message": "Das Bild konnte nicht geöffnet werden" }
+}

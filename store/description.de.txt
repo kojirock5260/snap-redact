@@ -1,0 +1,37 @@
+Bereich auswählen, verdecken, einrahmen, darauf zeigen und direkt in die Zwischenablage. Nichts verlässt den Rechner.
+
+Snap Redact ist für den Moment gedacht, in dem ein Teil einer Seite in Slack, in einen Fehlerbericht oder in ein Dokument soll, mit etwas Geschwärztem und einem Pfeil auf das Wichtige. Ein Durchgang: auswählen, markieren, kopieren. Kein Editor-Tab, kein Konto, kein Upload.
+
+Die Oberfläche folgt der Sprache des Browsers (8 Sprachen, darunter Deutsch). Die Screenshots in diesem Eintrag wurden in einem japanischen Browser aufgenommen.
+
+SO FUNKTIONIERT ES
+1. Auf das Symbol in der Symbolleiste klicken, das Kontextmenü verwenden oder Cmd+Umschalt+E drücken (Strg+Umschalt+E unter Windows und Linux).
+2. Einen Bereich aufziehen oder ein Element anklicken, um genau dieses auszuwählen. Cmd+A / Strg+A wählt die gesamte sichtbare Seite aus.
+3. Verdecken (1), Rahmen (2) oder Pfeil (3). Innerhalb der Auswahl ziehen, um zu zeichnen, oder ein Element anklicken, um es exakt zu verdecken oder einzurahmen.
+4. Kopieren (Cmd+C oder Eingabetaste) oder als PNG speichern (Cmd+S). Fertig.
+
+SCHWÄRZUNG, DIE SICH NICHT RÜCKGÄNGIG MACHEN LÄSST
+Verdecken malt einen einfarbigen, deckenden Block. Weichzeichner und Mosaik gibt es bewusst nicht: Beides lässt sich zurückrechnen, und ein bereits geteilter Screenshot lässt sich nicht zurückholen. Was verdeckt ist, ist aus dem Bild verschwunden.
+
+NICHTS VERLÄSST DEN RECHNER
+- Kein Server, keine Cloud, keine Analyse, keine Absturzberichte, keine externen Schriften
+- Keine storage-Berechtigung: Die Erweiterung speichert nichts, nicht einmal Einstellungen
+- Die Aufnahme wird innerhalb der Seite verarbeitet und direkt an die Zwischenablage oder den Download-Ordner übergeben
+
+KEINE WARNUNGEN BEI DER INSTALLATION
+Nur drei Berechtigungen: activeTab, scripting und contextMenus. Keine davon löst eine Warnung aus. clipboardWrite und downloads werden bewusst nicht angefordert.
+
+GEMACHT FÜR
+- Entwickler und QA, die Fehlerberichte schreiben
+- Support-Teams, die den Bildschirm eines Kunden mit verdeckten Kontodaten teilen
+- Alle, die Screenshots in Chats und Dokumente einfügen
+
+DETAILS
+- Elementauswahl: Beim Überfahren erscheint ein gestrichelter Umriss, ein Klick übernimmt das Rechteck dieses Elements. Die Seite selbst wird nie verändert
+- Auswahl mit den Pfeiltasten verschieben (Umschalt für 10 px), Größe über acht Griffe ändern
+- Retina-Qualität: Das Bild wird in Gerätepixeln exportiert
+- Mit dem Tastenkürzel lassen sich Hover-Menüs und Tooltips aufnehmen, ohne die Maus zu bewegen
+- 8 Sprachen, je nach Browsersprache: Deutsch, Englisch, Japanisch, Spanisch, Portugiesisch (Brasilien), Russisch, Französisch und Koreanisch
+- Nur Bereichsaufnahme. Eine Aufnahme der ganzen Seite ist bewusst nicht enthalten
+
+Open Source: https://github.com/kojirock5260/snap-redact
