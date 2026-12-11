@@ -107,8 +107,9 @@ in plain Node.
   no drag-to-move; dragging inside the selection is how shapes are drawn
 - **Clicking an element only borrows its rectangle.** The page DOM is never modified;
   the rectangle is laid over the captured image, so what you see is exactly what you
-  get. There is no automatic detection. You decide what to hide, every time. A
-  cross-origin iframe is opaque, so the whole iframe counts as one element
+  get. There is no automatic detection. You decide what to hide, every time. Open
+  shadow DOM and same-origin iframes are looked into. A closed shadow root or a
+  cross-origin iframe is opaque, so the whole thing counts as one element
 - **Shapes cannot be moved or resized after drawing.** Undo and draw again
 - **No text annotation.** Writing "see the arrow" next to the image is enough
 - **Some pages cannot be injected into**: the Web Store, `chrome://` pages, and

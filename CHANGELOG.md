@@ -2,6 +2,23 @@
 
 [日本語](CHANGELOG.ja.md)
 
+## Unreleased
+
+### Changed
+
+- Clicking an element now reaches inside open shadow DOM and same-origin iframes.
+  Until now only the host or the iframe was returned, so on a page built from web
+  components the whole component was the only thing to pick. An element inside an
+  iframe is cut off at what the iframe shows. A scaled or rotated iframe is not
+  entered, because its coordinates cannot be mapped back correctly. A closed shadow
+  root or a cross-origin iframe still counts as one element
+
+### Fixed
+
+- `Cmd+Shift+Z` / `Ctrl+Shift+Z` no longer undoes. Pressed as "redo", it removed one
+  more shape instead. There is no redo, so the key now does nothing, and it is not
+  passed to the page either
+
 ## 1.0.0 — 2026-09-16
 
 ### Added

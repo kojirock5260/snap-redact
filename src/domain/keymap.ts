@@ -133,7 +133,11 @@ export function resolveKey(e: KeyInput, ctx: KeyContext): Action | null {
       case "s":
         return { type: "save" };
       case "z":
-        return { type: "undo" };
+        // Shift 付きは「やり直し」のつもりで押される。やり直しは持っていないので、
+        // 取り消しとして受けると、戻したかった 1 つに加えてもう 1 つ消え、取り返せない。
+        // ページにも渡さない。裏の入力欄でやり直しが走っても、貼り付けてある絵は
+        // 変わらないので、押した本人は気づけない。
+        return e.shift ? { type: "swallow" } : { type: "undo" };
       default:
         return null;
     }

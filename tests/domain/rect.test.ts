@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { contains, diagonal, EDGE_SNAP, nudgeRect, snapPoint, toRect } from "../../src/domain/rect";
+import {
+  contains,
+  diagonal,
+  EDGE_SNAP,
+  intersect,
+  nudgeRect,
+  snapPoint,
+  toRect,
+} from "../../src/domain/rect";
 
 describe("toRect", () => {
   it("keeps a drag made toward the bottom right", () => {
@@ -30,6 +38,28 @@ describe("contains", () => {
   it("rejects a point outside", () => {
     expect(contains(r, { x: 9, y: 30 })).toBe(false);
     expect(contains(r, { x: 50, y: 61 })).toBe(false);
+  });
+});
+
+describe("intersect", () => {
+  const r = { x: 10, y: 10, w: 100, h: 50 };
+
+  it("returns the overlapping part", () => {
+    expect(intersect(r, { x: 60, y: 30, w: 100, h: 100 })).toEqual({ x: 60, y: 30, w: 50, h: 30 });
+  });
+
+  it("returns the inner rectangle when one contains the other", () => {
+    const inner = { x: 20, y: 20, w: 10, h: 10 };
+    expect(intersect(r, inner)).toEqual(inner);
+    expect(intersect(inner, r)).toEqual(inner);
+  });
+
+  it("returns null when they are apart", () => {
+    expect(intersect(r, { x: 200, y: 10, w: 20, h: 20 })).toBeNull();
+  });
+
+  it("returns null when they only share an edge, since that has no area", () => {
+    expect(intersect(r, { x: 110, y: 10, w: 20, h: 50 })).toBeNull();
   });
 });
 

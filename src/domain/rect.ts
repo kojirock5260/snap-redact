@@ -58,6 +58,26 @@ export function contains(r: Rect, p: Point): boolean {
 }
 
 /**
+ * 2 つの矩形が重なる部分。
+ *
+ * iframe の中の要素は、iframe に見えている範囲までしか写っていない。中でスクロール
+ * して半分はみ出した要素の矩形をそのまま借りると、iframe の外のページまで覆う。
+ *
+ * 辺で接しているだけなら重なりとはみなさない。面積の無い矩形は選べない。
+ *
+ * @param a 重ねる矩形
+ * @param b 重ねる矩形
+ * @returns 重なる部分。重ならなければ `null`
+ */
+export function intersect(a: Rect, b: Rect): Rect | null {
+  const x = Math.max(a.x, b.x);
+  const y = Math.max(a.y, b.y);
+  const w = Math.min(a.x + a.w, b.x + b.w) - x;
+  const h = Math.min(a.y + a.h, b.y + b.h) - y;
+  return w > 0 && h > 0 ? { x, y, w, h } : null;
+}
+
+/**
  * 端に吸い付く距離（CSS ピクセル）。
  *
  * オーバーレイはページのビューポートの中にしか置けない。ポインタを窓の外へ逃がして

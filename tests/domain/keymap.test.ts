@@ -76,6 +76,19 @@ describe("resolveKey / output", () => {
     expect(resolveKey(key("z", { meta: true }), annotate)).toEqual({ type: "undo" });
   });
 
+  it("does not undo on the redo shortcut, which would drop one more shape for good", () => {
+    expect(resolveKey(key("Z", { meta: true, shift: true }), annotate)).toEqual({
+      type: "swallow",
+    });
+    expect(resolveKey(key("z", { ctrl: true, shift: true }), annotate)).toEqual({
+      type: "swallow",
+    });
+  });
+
+  it("still undoes on a capitalized Z from CapsLock", () => {
+    expect(resolveKey(key("Z", { meta: true }), annotate)).toEqual({ type: "undo" });
+  });
+
   it("handles a capitalized key from Shift or CapsLock", () => {
     expect(resolveKey(key("C", { meta: true }), annotate)).toEqual({ type: "copy" });
   });
